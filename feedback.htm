@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get on my E-Mail List</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #faf7f2;
+    --brown: #4a2e1a;
+    --gold: #b8860b;
+    --rust: #c0633a;
+    --border: #d4c4b0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background-color: var(--cream);
+    font-family: 'Source Sans 3', sans-serif;
+    font-weight: 300;
+    color: var(--brown);
+    min-height: 100vh;
+    padding: 40px 20px;
+  }
+
+  .page-wrapper {
+    max-width: 620px;
+    margin: 0 auto;
+  }
+
+  header {
+    border-bottom: 2px solid var(--gold);
+    padding-bottom: 20px;
+    margin-bottom: 36px;
+    text-align: center;
+  }
+
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--brown);
+    margin-bottom: 6px;
+  }
+
+  header p {
+    font-size: 0.95rem;
+    color: var(--rust);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .form-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 36px 40px;
+    box-shadow: 0 2px 12px rgba(74,46,26,0.07);
+  }
+
+  .form-card > p {
+    font-size: 1rem;
+    margin-bottom: 28px;
+    line-height: 1.6;
+    color: #6b4c35;
+  }
+
+  .form-row {
+    margin-bottom: 20px;
+  }
+
+  .form-row label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--rust);
+    margin-bottom: 6px;
+  }
+
+  .form-row input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.98rem;
+    color: var(--brown);
+    background: var(--cream);
+    transition: border-color 0.2s, box-shadow 0.2s;
+    outline: none;
+  }
+
+  .form-row input:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(184,134,11,0.12);
+    background: #fff;
+  }
+
+  .inline-row {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: 2fr 1fr 1.2fr 1.2fr;
+  }
+
+  .phone-row {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .btn-row {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 30px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+
+  button[type="submit"] {
+    background: var(--brown);
+    color: var(--cream);
+    border: none;
+    padding: 12px 32px;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+  }
+
+  button[type="submit"]:hover { background: var(--rust); }
+  button[type="submit"]:active { transform: scale(0.98); }
+
+  button[type="reset"] {
+    background: transparent;
+    color: var(--brown);
+    border: 1px solid var(--border);
+    padding: 12px 28px;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+  }
+
+  button[type="reset"]:hover {
+    border-color: var(--rust);
+    color: var(--rust);
+  }
+
+  .note {
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #9a7d65;
+    text-align: center;
+  }
+
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.8rem;
+    color: #9a7d65;
+    font-style: italic;
+  }
+</style>
+</head>
+<body>
+<div class="page-wrapper">
+
+  <header>
+    <h1>JIM'S MAILING LIST</h1>
+    <p>Stay connected &amp; informed<br>
+	I NEVER SHARE YOUR INFORMATION</p>
+  </header>
+
+  <div class="form-card">
+    <p>Please provide the following information to join the mailing list:</p>
+
+    <!--
+      FREE FORMSPREE SETUP — 3 simple steps:
+      1. Go to https://formspree.io and sign up for a free account.
+      2. Create a new form and confirm your email (jw157@columbia.edu).
+      3. Replace "YOUR_FORM_ID" below with the ID Formspree gives you (looks like "xpwzabcd").
+      Free plan: 50 submissions/month, no coding or server needed.
+    -->
+    <form action="https://formspree.io/f/xzdjzqey" method="POST">
+
+      <!-- These hidden fields carry the email subject to Formspree -->
+      <input type="hidden" name="_subject" value="NIA E-MAIL LIST — New Signup">
+
+      <div class="form-row">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" size="40">
+      </div>
+
+      <div class="form-row">
+        <label for="affiliation">Your Business (if any)</label>
+        <input type="text" id="affiliation" name="affiliation" size="40">
+      </div>
+
+      <div class="form-row">
+        <label for="email">Your Email Address</label>
+        <input type="email" id="email" name="email" size="40" required>
+      </div>
+
+      
+      <div class="form-row">
+        <label for="address">Street Address</label>
+        <input type="text" id="address" name="address" size="40">
+      </div>
+
+      <div class="form-row">
+        <label>City / State / Zip / Country</label>
+        <div class="inline-row">
+          <input type="text" name="city" placeholder="City">
+          <input type="text" name="state" placeholder="State">
+          <input type="text" name="zip" placeholder="Zip">
+          <input type="text" name="country" value="USA" placeholder="Country">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label>Phone Numbers</label>
+        <div class="phone-row">
+          <input type="tel" name="home_phone" placeholder="Home">
+          <input type="tel" name="business_phone" placeholder="Business">
+          <input type="tel" name="fax" placeholder="Fax">
+        </div>
+      </div>
+
+      <div class="btn-row">
+        <button type="submit">Send Form</button>
+        <button type="reset">Reset Form</button>
+      </div>
+
+    </form>
+    <p class="note">Your information is used solely for the Nia mailing list.</p>
+  </div>
+
+  <footer>This page uses <a href="https://formspree.io" style="color:inherit">Formspree</a> to deliver your form securely.</footer>
+
+</div>
+</body>
+</html>
